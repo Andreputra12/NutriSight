@@ -1,0 +1,6 @@
+streamlit
+ultralytics
+pandas
+openpyxl
+pillow
+opencv-python
