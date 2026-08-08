@@ -3,4 +3,4 @@ ultralytics
 pandas
 openpyxl
 pillow
-opencv-python
+opencv-python-headless
